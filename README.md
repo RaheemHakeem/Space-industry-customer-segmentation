@@ -15,7 +15,7 @@ The goal was to turn the raw data into clear, explainable segments. Each contact
 - Which of the client's services may best match each segment?
 
 # My Role
-I was the team lead for a team of four, and I worked mainly on:
+I was the team lead for a team of six, and I worked mainly on:
 
 - Data preparation and analysis (Python notebook): linking the three data sheets by company ID, grouping 21 sales categories into 6 interest groups, building the 11 clustering features, and running and comparing the K-Means models.
 - Power BI dashboard: preparing the data model, writing the DAX measures, and designing the three report pages, the KPI cards and the dark theme.
